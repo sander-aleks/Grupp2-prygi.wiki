@@ -35,6 +35,10 @@ Projekti kulg:
 5.	20.09 päeva kokkuvõte järgneva plaani väljamõtlemine.
 
 
+Teise päeva tegevus:
+
+Andmebaasiga tutvumine ja sellega töö alustamine ja täitmine.
+
  
 
 
