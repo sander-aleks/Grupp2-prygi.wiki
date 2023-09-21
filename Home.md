@@ -37,7 +37,8 @@ Projekti kulg:
 
 Teise päeva tegevus:
 
-Andmebaasiga tutvumine ja sellega töö alustamine ja täitmine.
+Andmebaasiga tutvumine ja sellega töö alustamine ja täitmine. Figmas disaini loomine ja koodi kirjutamine selle järgi.
+Probleemide tuletus ja nende lahendamine.
 
  
 ![image](https://github.com/sander-aleks/Grupp2-prygi/assets/93149372/6e74bdc5-0dfb-4e96-80f2-f7590c9191e8)
