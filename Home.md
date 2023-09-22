@@ -1,14 +1,23 @@
 Welcome to the Grupp2-prygi wiki!
 Prügi sorteerimine.
+Jakob Vapper
+Raiko Tõhk
+Anree Salumäe
+Sander-Aleks Mander
+Mattias Maasik
+Siim Oll
+Kertu Beljäev
+Airi Zenkevics
+
 
 Kuidas:
 
 1.	Valmistada app, mis annab lihtsalt info prügi sorteerimise kohta.
-2.	Kasutada saab prügikastide juures.
+2.	Kasutada saab kodus prügikastide ja ka väljas prügikonteinerite juures.
 3.	Tekitama andmebaasi kõikide prügikastide ja prügisortidega.
 4.	Tekitame API, mis lubab andmebaasist prügisorteeringu kätte saada.
 5.	Tekitame veebi, mis näitab API tulevaid andmeid.
-6.	(Võimalusel saab luua ka telefoni APPi.
+6.	(Võimalusel saab luua ka telefoni APPi.)
 
                Milleks:
 1.	Et suurendada prügisorteerimise teadlikust inimestes ja teha seda rohkem saadavaks.
