@@ -38,12 +38,14 @@ Projekti kulg:
 Teise päeva tegevus:
 
 Andmebaasiga tutvumine ja sellega töö alustamine ja täitmine. Figmas disaini loomine ja koodi kirjutamine selle järgi.
-Probleemide tuletus ja nende lahendamine.
+Probleemide tuletus ja nende lahendamine. 
 
  
 ![image](https://github.com/sander-aleks/Grupp2-prygi/assets/93149372/6e74bdc5-0dfb-4e96-80f2-f7590c9191e8)
 ![image](https://github.com/sander-aleks/Grupp2-prygi/assets/93149372/a3f38ae8-8104-4645-aa98-0b9e51885a71)
 
+Kolmas päev: 
 
+Peamine plaan nurjus ja alustasime plaan B-ga, et näidata, mis meie mõte oli. Aja puuduse tõttu alustasime HTML ja CSSis kodeerima lehte, mis oli algupäraselt planeeritud Javascriptis. 
 
 
